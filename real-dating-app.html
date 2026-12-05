@@ -5,8 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
     <link rel="stylesheet" href="css/animate.css">
     
@@ -20,14 +21,623 @@
     
     <link rel="stylesheet" href="css/flaticon.css">
     <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --yellow: #FFD700;
+            --orange: #FF6B35;
+            --orange-dark: #E85A2B;
+            --yellow-light: #FFF8DC;
+            --orange-light: #FFF4E6;
+            --text-dark: #1a1a1a;
+            --text-light: #4a4a4a;
+            --bg-cream: #FFFBF5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif !important;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background: var(--bg-cream);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'DM Serif Display', serif !important;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        /* Animated Background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #FFF8DC 0%, #FFE5CC 50%, #FFF8DC 100%);
+            background-size: 200% 200%;
+            animation: gradientShift 15s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Navbar */
+        .ftco_navbar {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(20px);
+            border-bottom: 3px solid var(--orange);
+            box-shadow: 0 4px 6px rgba(255, 107, 53, 0.1);
+            padding: 1.5rem 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700 !important;
+            font-size: 1.75rem !important;
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -1px;
+        }
+
+        #ftco-navbar .nav-link {
+            color: var(--text-dark) !important;
+            font-weight: 600 !important;
+            text-transform: uppercase;
+            font-size: 0.875rem;
+            letter-spacing: 1px;
+            margin: 0 1rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        #ftco-navbar .nav-link::before {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--orange) 0%, var(--yellow) 100%);
+            transition: width 0.3s ease;
+        }
+
+        #ftco-navbar .nav-link:hover::before,
+        #ftco-navbar .nav-link.active::before {
+            width: 100%;
+        }
+
+        #ftco-navbar .nav-link:hover,
+        #ftco-navbar .nav-link.active {
+            color: var(--orange) !important;
+        }
+
+        /* Hero Section */
+        #home-section {
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%);
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 150px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #home-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        #home-section h1, #home-section h2 {
+            color: white !important;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+        }
+
+        #home-section h1 span {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1.5rem;
+            border-radius: 15px;
+            border: 3px solid white;
+            display: inline-block;
+            transform: rotate(-2deg);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: rotate(-2deg) translateY(0px); }
+            50% { transform: rotate(-2deg) translateY(-10px); }
+        }
+
+        #home-section .btn-primary {
+            background: white !important;
+            color: var(--orange) !important;
+            border: 3px solid white !important;
+            padding: 0.875rem 2rem !important;
+            border-radius: 50px !important;
+            font-weight: 700 !important;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        #home-section .btn-primary:hover {
+            transform: scale(1.1) rotate(2deg);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        #home-section .btn-white {
+            background: transparent !important;
+            color: white !important;
+            border: 3px solid white !important;
+            padding: 0.875rem 2rem !important;
+            border-radius: 50px !important;
+            font-weight: 700 !important;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        #home-section .btn-white:hover {
+            background: white !important;
+            color: var(--orange) !important;
+            transform: scale(1.1) rotate(-2deg);
+        }
+
+        /* Section Headings */
+        .heading-section .big,
+        .heading-section h1.big {
+            font-size: clamp(3rem, 6vw, 6rem);
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+            opacity: 0.3;
+            position: absolute;
+            top: -2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 0;
+            white-space: nowrap;
+        }
+
+        .heading-section h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--text-dark);
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Resume Wrap Cards */
+        .resume-wrap {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            border: 3px solid var(--orange);
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.15);
+            transition: all 0.3s ease;
+            transform: rotate(-1deg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .resume-wrap:nth-child(even) {
+            transform: rotate(1deg);
+        }
+
+        .resume-wrap:hover {
+            transform: translateY(-10px) rotate(0deg) scale(1.02) !important;
+            box-shadow: 0 20px 40px rgba(255, 107, 53, 0.3);
+            border-color: var(--yellow);
+        }
+
+        .resume-wrap .date {
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .resume-wrap table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .resume-wrap table thead td h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            background: none;
+            -webkit-text-fill-color: var(--text-dark);
+        }
+
+        .resume-wrap table tbody td {
+            padding: 1rem 0;
+            border-bottom: 2px solid var(--orange-light);
+        }
+
+        .resume-wrap table tbody td:last-child {
+            border-bottom: none;
+        }
+
+        .resume-wrap table tbody td p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .resume-wrap table tbody td p b {
+            color: var(--orange);
+            font-weight: 700;
+        }
+
+        /* Services/Persona Cards */
+        .services-1 {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            border: 3px solid var(--orange);
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.15);
+            transition: all 0.3s ease;
+            transform: rotate(-2deg);
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .services-1:nth-child(even) {
+            transform: rotate(2deg);
+        }
+
+        .services-1:hover {
+            transform: translateY(-15px) rotate(0deg) scale(1.03) !important;
+            box-shadow: 0 25px 50px rgba(255, 107, 53, 0.4);
+            border-color: var(--yellow);
+            color: inherit;
+        }
+
+        .services-1 .desc h2 {
+            color: var(--orange);
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .services-1 .desc p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .services-1 .desc p b {
+            color: var(--orange);
+            font-weight: 700;
+        }
+
+        /* Hero Hire Section */
+        .ftco-hireme {
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%) !important;
+            padding: 6rem 0;
+            border-radius: 50px 50px 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ftco-hireme::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .ftco-hireme h2 {
+            color: white !important;
+            font-size: clamp(2rem, 4vw, 3rem);
+            position: relative;
+            z-index: 2;
+        }
+
+        .ftco-hireme h2 span {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1.5rem;
+            border-radius: 15px;
+            border: 3px solid white;
+            display: inline-block;
+            transform: rotate(2deg);
+        }
+
+        .ftco-hireme .btn-primary {
+            background: white !important;
+            color: var(--orange) !important;
+            border: 3px solid white !important;
+            padding: 1rem 2.5rem !important;
+            border-radius: 50px !important;
+            font-weight: 700 !important;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 2;
+        }
+
+        .ftco-hireme .btn-primary:hover {
+            transform: scale(1.1) rotate(-2deg);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Footer */
+        .ftco-footer {
+            background: var(--text-dark) !important;
+            color: white;
+            padding: 3rem 0 2rem;
+        }
+
+        .ftco-footer h2 {
+            color: white !important;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .ftco-footer p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .ftco-footer a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+        }
+
+        .ftco-footer a:hover {
+            color: white;
+        }
+
+        .ftco-footer-social .icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--orange) 0%, var(--yellow) 100%);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            color: white;
+            margin-right: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .ftco-footer-social .icon:hover {
+            transform: rotate(15deg) scale(1.2);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Sections */
+        .ftco-section {
+            background: white;
+            padding: 6rem 0;
+        }
+
+        .ftco-section:nth-child(even) {
+            background: var(--bg-cream);
+        }
+
+        .ftco-no-pb {
+            padding-bottom: 0 !important;
+        }
+
+        /* Images */
+        .img img {
+            border-radius: 20px;
+            border: 3px solid var(--orange);
+            box-shadow: 0 15px 35px rgba(255, 107, 53, 0.2);
+            transition: all 0.3s ease;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .img img:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 20px 45px rgba(255, 107, 53, 0.3);
+        }
+
+        iframe {
+            border-radius: 20px !important;
+            border: 3px solid var(--orange) !important;
+            box-shadow: 0 15px 35px rgba(255, 107, 53, 0.2) !important;
+            max-width: 100%;
+        }
+
+        /* Responsive Images */
+        img[width],
+        img[height] {
+            max-width: 100% !important;
+            height: auto !important;
+        }
+
+        @media (max-width: 768px) {
+            .resume-wrap,
+            .services-1 {
+                transform: rotate(0deg) !important;
+                padding: 1.5rem !important;
+            }
+
+            .heading-section .big {
+                font-size: 2.5rem;
+                top: -0.5rem;
+            }
+
+            .heading-section h2 {
+                font-size: 1.75rem !important;
+            }
+
+            #home-section {
+                padding: 120px 0 60px;
+                min-height: auto;
+            }
+
+            #home-section h1,
+            #home-section h2 {
+                font-size: 1.75rem !important;
+            }
+
+            .ftco-section {
+                padding: 3rem 0 !important;
+            }
+
+            .resume-wrap table {
+                font-size: 0.875rem;
+            }
+
+            .resume-wrap table thead td h2 {
+                font-size: 1.25rem !important;
+            }
+
+            .services-1 .desc h2 {
+                font-size: 1.5rem !important;
+            }
+
+            .ftco-hireme {
+                padding: 3rem 0 !important;
+                border-radius: 30px 30px 0 0 !important;
+            }
+
+            .ftco-hireme h2 {
+                font-size: 1.5rem !important;
+            }
+
+            img[width="1200"],
+            img[width="1100"] {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            iframe {
+                width: 100% !important;
+                height: 400px !important;
+            }
+
+            .img img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .col-md-4,
+            .col-md-6,
+            .col-lg-5,
+            .col-lg-7 {
+                margin-bottom: 2rem;
+            }
+
+            .row.d-md-flex {
+                flex-direction: column;
+            }
+
+            .slider-text {
+                text-align: center !important;
+            }
+
+            .one-forth {
+                width: 100% !important;
+                margin-top: 2rem;
+            }
+
+            #home-section .btn-primary,
+            #home-section .btn-white {
+                display: block;
+                width: 100%;
+                margin: 0.5rem 0;
+            }
+
+            .resume-wrap table tbody td {
+                padding: 0.75rem 0;
+                font-size: 0.875rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            #home-section {
+                padding: 100px 0 40px;
+            }
+
+            #home-section h1,
+            #home-section h2 {
+                font-size: 1.5rem !important;
+            }
+
+            .resume-wrap {
+                padding: 1rem !important;
+            }
+
+            .services-1 {
+                padding: 1.5rem !important;
+            }
+
+            .navbar-brand {
+                font-size: 1.5rem !important;
+            }
+
+            .ftco-section {
+                padding: 2rem 0 !important;
+            }
+
+            iframe {
+                height: 300px !important;
+            }
+        }
+    </style>
   </head>
   <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
 	  
 	  
     <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
 	    <div class="container">
-	      <a class="navbar-brand" href="prod_index.html">A.G.</a>
+	      <a class="navbar-brand" href="index.html">A.G.</a>
 	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
 	        <span class="oi oi-menu"></span> Menu
 	      </button>
@@ -50,8 +660,8 @@
 	      	<div class="overlay"></div>
 	        <div class="container">
 	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div>
-	          		<img src="images/mockup_1.png" width = "1200" height = "500" align="right">
+	          	<div style="width: 100%; text-align: center; margin-bottom: 2rem;">
+	          		<img src="images/mockup_1.png" style="max-width: 100%; height: auto;" alt="Lonie Mockup">
 	          	</div>
 		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '150%' }">
 		          	<div class="text">
@@ -72,7 +682,7 @@
     			<div class="col-md-6 col-lg-5 d-flex">
     				<div class="img-about img d-flex align-items-stretch">
     					<div class="overlay"></div>
-	    				<div class="img d-flex align-self-stretch align-items-center" style="background-image:url(images/profile.png);">
+	    				<div class="img d-flex align-self-stretch align-items-center" style="background-image:url(images/profile.jpeg);">
 	    					<video autoplay muted><source src="images\Rise in Introvertism and Loneliness.mp4" type="video/mp4">
 	    					</video>
 	    				</div>
@@ -366,12 +976,14 @@
     				<br>
 		            <h2 class="mb-4">User Journey</h2>
 	    					<div class="img d-flex align-self-stretch align-items-center" style="background-image:url(../images/UserJourney1.png);"></div>
-	    					<img  class="img align-self-stretch" src="images/UserJourney1.png" width = "1200" height = "900">
+	    					<img class="img align-self-stretch" src="images/UserJourney1.png" style="max-width: 100%; height: auto;" alt="User Journey">
 
 		        <br>
     				<br>
 		            <h2 class="mb-4">Wireframes</h2>
-	    					<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="1200" height="900" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FWwB5eKJ6ygr3qnYdyBo6uY%2FSecret_project%3Ftype%3Ddesign%26node-id%3D199-1158%26t%3D1RzgJ1Kj6uicS8dA-1%26scaling%3Dscale-down%26page-id%3D0%253A1%26starting-point-node-id%3D199%253A1158%26mode%3Ddesign" allowfullscreen></iframe>
+	    					<div style="position: relative; padding-bottom: 75%; height: 0; overflow: hidden; max-width: 100%;">
+	    						<iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 20px;" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FWwB5eKJ6ygr3qnYdyBo6uY%2FSecret_project%3Ftype%3Ddesign%26node-id%3D199-1158%26t%3D1RzgJ1Kj6uicS8dA-1%26scaling%3Dscale-down%26page-id%3D0%253A1%26starting-point-node-id%3D199%253A1158%26mode%3Ddesign" allowfullscreen></iframe>
+	    					</div>
 
     			</div>
     		</div>
@@ -386,7 +998,7 @@
             <h2 class="mb-4">Development</h2>
             <p>A plan to get the MVP developed as quickly as possible.</p>
           </div>
-          <img  class="img align-self-stretch" src="images/timeline.png" width = "1100" height = "375">
+          <img class="img align-self-stretch" src="images/timeline.png" style="max-width: 100%; height: auto;" alt="Development Timeline">
 
 	        </div>
 	        <center>
@@ -634,7 +1246,7 @@
             <div class="ftco-footer-widget mb-4 ml-md-4">
               <h2 class="ftco-heading-2">Links</h2>
               <ul class="list-unstyled">
-                <li><a href="prod_index.html"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
+                <li><a href="index.html"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
                 <li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
               </ul>
             </div>
