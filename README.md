@@ -1,6 +1,6 @@
 # Anitya Gangurde — Minimal Portfolio
 
-A lightweight, responsive, typography-first personal website, refined with selected Medium writing, clearer product evidence, and an expanded personal note. No build tools, JavaScript, tracking, dependencies, web fonts, or hero image sequences.
+A lightweight, responsive, typography-first personal website, refined with selected Medium writing, clearer product evidence, and an expanded personal note. No build tools, frameworks, tracking, dependencies, web fonts, or hero image sequences.
 
 ## Open and edit
 
@@ -8,7 +8,7 @@ A lightweight, responsive, typography-first personal website, refined with selec
 2. Open `index.html` directly in a browser. Everything essential works without a server.
 3. Edit text, project statuses, and links directly in `index.html`. Project sections are marked by HTML comments.
 4. Change styles in `styles.css`. Colors, fonts, and spacing tokens are at the top.
-5. Optional: edit the case notes in `labcap.html` and `lonie.html`.
+5. Optional: edit the LabCap case note in `labcap.html`.
 6. If you want to add a downloadable resume later, put the PDF in `assets/` and add a link in the footer.
 
 For local development, from this folder run `python -m http.server 8000`, then open `http://localhost:8000`.
@@ -26,14 +26,14 @@ For local development, from this folder run `python -m http.server 8000`, then o
 - **contac.in** — copy is based on your stated ambition to rethink human communication, not on a verified live product. There is deliberately no broken public demo button; add one once a public site exists.
 - **Stealth social project**: removed from the site in December 2026.
 - **LabCap** — case note uses your original project background and public project pitch, with scope described conservatively as concept/prototype rather than an established funding service.
-- **Lonie / Explainable AI** — included under earlier explorations, rather than competing for attention with current side projects.
+- **Lonie**: removed in December 2026.
 - **Privacy** — the uploaded resume (containing your phone number) is intentionally **not** included as a public download.
 
 ## File list
 
 - `index.html` — homepage, all projects and contact links.
 - `styles.css` — responsive design and case page styles.
-- `labcap.html`, `lonie.html` — concise case notes.
+- `labcap.html`: LabCap case note.
 - `assets/favicon.svg` — tiny vector favicon.
 - `assets/xai-for-everyone-preview.pdf`: 9-page preview of the XAI for Everyone e-book.
 - `assets/social-preview.png` — social sharing preview image; `assets/social-preview.svg` is the editable source.
@@ -75,3 +75,8 @@ Text-only update. Layout, sections and design are unchanged from the October ver
 - Other explorations: JARVIS added. Explainable AI links to the XAI for Everyone preview PDF and its Colab notebook.
 - Honesty rules: 650+ are registered users, not customers. No em dashes.
 - A case-study grid was tried and dropped: too long and too busy. Keep copy short.
+- Hero: a faint random node network (canvas, fixed seed) that fades out softly around the measured text and fires like neurons near the cursor: sparks spread to neighbours and die out, with an occasional spontaneous spark. Scrolling gives the hero an elastic pull and release (layers lag, stretch slightly, spring back). Inline script at the end of `index.html`, styles under "Hero neuron grid" in `styles.css`. Reduced motion: static grid, no spring.
+- LabCap page: search-friendly title and description for "research crowdfunding India", SoftwareApplication JSON-LD, and two calls to action: request the APK by email (pre-filled), or talk as an investor or partner.
+- Footer: GitHub activity calendar. It's drawn from github-contributions-api.jogruber.de, loads only near the footer, and stays hidden if the data fails.
+- LabCap modal: on the homepage, the LabCap links open a `<dialog>` with an investor note and the APK and investor links. labcap.html stays as the page search engines index, with the same "For investors" section and its sources. Without JS, the links go to the page. `index.html#labcap` opens the modal directly.
+- Removed: Lonie (page and row) and the Quillnod workflow strip. JARVIS has a "Code on GitHub" link.
