@@ -45,35 +45,8 @@
   .system-doodle{transition:none}
 }
 
-/* December 2026: AI PM focus. Case studies, skills, hero links. Still no JavaScript. */
+/* December 2026: small additions only. */
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.eyebrow{margin:0}
-.hero-links{display:flex;flex-wrap:wrap;gap:14px}
-.hero-aside .hero-links a{font-weight:600;font-size:12px}
-.work{padding-top:40px;padding-bottom:90px}
-.case-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.case-card{padding:30px 32px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.case-card-meta{margin:0;font:10px var(--mono);letter-spacing:.075em;color:var(--muted)}
-.case-card-meta span{color:var(--accent);margin-right:10px}
-.case-card h3{font-family:var(--serif);font-size:clamp(28px,3vw,38px);font-weight:400;letter-spacing:-.04em;line-height:1.12;margin:16px 0 22px}
-.case-card dl{margin:0;display:grid;grid-template-columns:86px minmax(0,1fr);gap:11px 16px}
-.case-card dt{font:10px/2 var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.case-card dd{margin:0;font-size:14px;line-height:1.62;color:var(--ink-secondary)}
-.case-card dt:nth-of-type(3)+dd{color:var(--ink);font-weight:600}
-.experience-role{font-size:13px!important;font-weight:600;color:var(--ink)!important;margin-top:6px!important}
-.experience-item strong{font-weight:650}
-.experience-item p strong{color:var(--ink)}
-.skills{margin:46px 0 0 265px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid var(--line);padding-top:22px}
-.skills dt{font:10px var(--mono);letter-spacing:.075em;color:var(--muted);text-transform:uppercase;margin-bottom:10px}
-.skills dd{margin:0;font-size:13px;line-height:1.7;color:var(--ink-secondary)}
-@media(max-width:1000px){.skills{margin-left:195px;grid-template-columns:1fr;gap:18px}.case-list{grid-template-columns:1fr}}
-@media(max-width:700px){
-  .work{padding-top:28px;padding-bottom:70px}
-  .case-card{padding:24px 20px 28px}
-  .case-card dl{grid-template-columns:1fr;gap:3px}
-  .case-card dd{margin-bottom:9px;font-size:13px}
-  .skills{margin-left:0;margin-top:32px}
-}
-.mini-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:4px}
+.mini-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:2px}
 .mini-links a{font-size:12px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
 .mini-links a span{font-weight:400;margin-left:4px}

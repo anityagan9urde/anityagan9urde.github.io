@@ -66,10 +66,12 @@ See `CHANGES.md` for the concise copy revisions. No dependencies or JavaScript a
 
 ## December 2026 · AI PM focus
 
-- Repositioned for AI Product Manager roles: new title, meta description, Open Graph/Twitter tags, JSON-LD Person (Mumbai, sameAs LinkedIn/GitHub/Medium).
-- Hero states the role. "Currently" now reads "Open to AI PM roles, Mumbai or remote", with LinkedIn, GitHub and Medium links.
-- New **Selected work** section: four short case studies (Problem, What I did, Result, Learned). Honesty rules: 650+ are registered users, not customers; the ₹10 lakh figure is a pipeline; no percentage on the credits uplift.
-- Experience shows real titles and dates, plus a skills block.
-- Linkfluencer renamed to Quillnod (quillnod.com). "Something social" removed. JARVIS added under Other explorations.
-- Explainable AI links to the XAI for Everyone preview PDF (assets/xai-for-everyone-preview.pdf, 9 pages) and its Colab notebook. `archive/` removed from the site: the cyberpunk site lives on the `cyberpunk` branch.
-- No em dashes in site copy. Social preview PNG re-rendered from the SVG.
+Text-only update. Layout, sections and design are unchanged from the October version, and the page is no longer than before.
+
+- Head: AI PM title, meta description, Open Graph/Twitter tags, Person JSON-LD.
+- Hero and About state the AI PM role. "Currently" reads "Open to AI PM roles. Mumbai or remote."
+- Experience lists real titles and years.
+- Linkfluencer renamed to Quillnod (quillnod.com). "Something social" removed.
+- Other explorations: JARVIS added. Explainable AI links to the XAI for Everyone preview PDF and its Colab notebook.
+- Honesty rules: 650+ are registered users, not customers. No em dashes.
+- A case-study grid was tried and dropped: too long and too busy. Keep copy short.
