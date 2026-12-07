@@ -69,14 +69,18 @@ See `CHANGES.md` for the concise copy revisions. No dependencies or JavaScript a
 Text-only update. Layout, sections and design are unchanged from the October version, and the page is no longer than before.
 
 - Head: AI PM title, meta description, Open Graph/Twitter tags, Person JSON-LD.
-- Hero and About state the AI PM role. "Currently" reads "Open to AI PM roles. Mumbai or remote."
+- Positioning: product manager with about 5 years who uses AI to work faster (not an agentic AI specialist). "Currently" reads "Open to product roles. Mumbai or remote."
 - Experience lists real titles and years.
 - Linkfluencer renamed to Quillnod (quillnod.com). "Something social" removed.
 - Other explorations: JARVIS added. Explainable AI links to the XAI for Everyone preview PDF and its Colab notebook.
 - Honesty rules: 650+ are registered users, not customers. No em dashes.
 - A case-study grid was tried and dropped: too long and too busy. Keep copy short.
-- Hero: a faint random node network (canvas, fixed seed) that fades out softly around the measured text and fires like neurons near the cursor: sparks spread to neighbours and die out, with an occasional spontaneous spark. Scrolling gives the hero an elastic pull and release (layers lag, stretch slightly, spring back). Inline script at the end of `index.html`, styles under "Hero neuron grid" in `styles.css`. Reduced motion: static grid, no spring.
+- Hero: a faint random node network (canvas, fixed seed) that fades out softly around the measured text and fires like neurons near the cursor: sparks spread to neighbours and die out, with an occasional spontaneous spark. Inline script at the end of `index.html`, styles under "Hero neuron grid" in `styles.css`. Reduced motion: static network. No scroll effects.
 - LabCap page: search-friendly title and description for "research crowdfunding India", SoftwareApplication JSON-LD, and two calls to action: request the APK by email (pre-filled), or talk as an investor or partner.
 - Footer: GitHub activity calendar. It's drawn from github-contributions-api.jogruber.de, loads only near the footer, and stays hidden if the data fails.
 - LabCap modal: on the homepage, the LabCap links open a `<dialog>` with an investor note and the APK and investor links. labcap.html stays as the page search engines index, with the same "For investors" section and its sources. Without JS, the links go to the page. `index.html#labcap` opens the modal directly.
 - Removed: Lonie (page and row) and the Quillnod workflow strip. JARVIS has a "Code on GitHub" link.
+- Headline: "I build things / people find useful." Intro AI line: "I use AI to speed up technical delivery, from first prototype to production handoff."
+- No pills, status dots or highlight underlines. Project status is plain text ("Live · AI writing tool"); "Currently" is a plain italic line.
+- Hero background: real star positions for Orion and its neighbours (Taurus with Aldebaran and the Pleiades, Sirius, Procyon, Lepus, Gemini's feet), plus faint filler stars. Jittered slightly (not rotated), joined by their real constellation lines (filler stars unconnected); sparks travel along the figures. Brighter stars draw larger.
+- Founder, investor and hiring-manager review (Dec 2026) applied: Revca "Intern to Product & Growth Head", Strique "I ran 30+ customer interviews", LabCap ownership line, projects intro framed as own-time work, contac.in status "In research", FY labels and the 2020 date on the investor stats, title and description aimed at B2B SaaS and martech.
